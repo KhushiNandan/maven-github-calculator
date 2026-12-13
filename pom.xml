@@ -14,7 +14,12 @@
     <maven.compiler.source>17</maven.compiler.source>
     <maven.compiler.target>17</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <sonar.projectKey>Jenkins-project</sonar.projectKey>
+    <sonar.projectName>Jenkins-project</sonar.projectName>
+    <sonar.host.url>http://localhost:9000</sonar.host.url>
 </properties>
+
+
 
 <dependencies>
     <dependency>
@@ -32,6 +37,11 @@
             <artifactId>maven-surefire-plugin</artifactId>
             <version>3.2.5</version>
         </plugin>
+      <plugin>
+          <groupId>org.sonarsource.scanner.maven</groupId>
+          <artifactId>sonar-maven-plugin</artifactId>
+          <version>5.8.0.7211</version>
+      </plugin>
     </plugins>
 </build>
 </project>
